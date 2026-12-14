@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4th Grade Classroom Hub — Page 2: Centers & Games</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cline x1='32' y1='4' x2='32' y2='16' stroke='%23333' stroke-width='2'/%3E%3Cpolygon points='32,4 44,8 32,12' fill='%23e63946'/%3E%3Cpolygon points='12,28 32,14 52,28' fill='%238d0801'/%3E%3Crect x='14' y='28' width='36' height='28' fill='%23d62828'/%3E%3Crect x='4' y='36' width='10' height='20' fill='%23ba181b'/%3E%3Crect x='50' y='36' width='10' height='20' fill='%23ba181b'/%3E%3Ccircle cx='32' cy='23' r='4' fill='%23f1faee' stroke='%231d3557' stroke-width='1.5'/%3E%3Crect x='27' y='42' width='10' height='14' fill='%234a2c2a'/%3E%3Crect x='18' y='32' width='6' height='6' fill='%23a8dadc'/%3E%3Crect x='40' y='32' width='6' height='6' fill='%23a8dadc'/%3E%3Crect x='18' y='42' width='6' height='6' fill='%23a8dadc'/%3E%3Crect x='40' y='42' width='6' height='6' fill='%23a8dadc'/%3E%3Crect x='7' y='40' width='4' height='5' fill='%23a8dadc'/%3E%3Crect x='53' y='40' width='4' height='5' fill='%23a8dadc'/%3E%3Crect x='2' y='56' width='60' height='4' fill='%23495057'/%3E%3C/svg%3E">
+<style>
+:root { --bg-color: #e0f7fa; --dot-color: #b2ebf2; --header-grad: linear-gradient(135deg, #0077b6, #00b4d8); --card-bg: #ffffff; --card-border: #ade8f4; --text-main: #1d3557; --accent-btn: #ffb703; --accent-btn-hover: #fb8500; --badge-bg: #e0f7fa; --badge-text: #0077b6; --font-family: "Trebuchet MS", "Segoe UI", sans-serif; --font-scale: 1; --card-radius: 20px; --dash-max: 1020px; --dash-gap: 20px; }
+* { box-sizing: border-box; }
+body { font-family: var(--font-family); background-color: var(--bg-color); background-image: radial-gradient(var(--dot-color) 2px, transparent 2px); background-size: 24px 24px; color: var(--text-main); margin: 0; padding: 20px; display: flex; justify-content: center; font-size: calc(16px * var(--font-scale)); transition: background-color 0.3s, color 0.3s; }
+body.no-dots { background-image: none; }
+body.no-shadows .card, body.no-shadows .header-card { box-shadow: none !important; }
+body.reduce-motion *, body.reduce-motion *::before, body.reduce-motion *::after { transition: none !important; }
+.dashboard { max-width: var(--dash-max); width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: var(--dash-gap); }
+.header-card { grid-column: span 2; background: var(--header-grad); color: white; padding: 20px 26px; border-radius: var(--card-radius); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); border: 4px solid rgba(255, 255, 255, 0.85); gap: 15px; flex-wrap: wrap; }
+.header-card h1 { margin: 0; font-size: 1.85em; }
+#greeting { margin: 5px 0 0; font-size: 1.05em; opacity: 0.92; }
+.header-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.nav-link { background: rgba(255, 255, 255, 0.25); color: white; border: 2px solid white; padding: 10px 15px; border-radius: 14px; font-size: 1.05em; font-weight: bold; text-decoration: none; display: flex; align-items: center; gap: 6px; transition: transform 0.15s, background 0.2s; }
+.nav-link:hover { background: rgba(255, 255, 255, 0.4); transform: scale(1.04); }
+.clock-box { text-align: right; background: rgba(255, 255, 255, 0.2); padding: 10px 16px; border-radius: 14px; }
+#clock { font-size: 1.65em; font-weight: bold; letter-spacing: 1px; }
+#date { font-size: 0.85em; }
+.settings-trigger { background: rgba(255, 255, 255, 0.25); color: white; border: 2px solid white; padding: 10px 15px; border-radius: 14px; font-size: 1.05em; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: transform 0.15s, background 0.2s; }
+.settings-trigger:hover { background: rgba(255, 255, 255, 0.4); transform: scale(1.04); }
+.card { background: var(--card-bg); padding: 22px; border-radius: var(--card-radius); box-shadow: 0 5px 10px rgba(0,0,0,0.08); border: 3px solid var(--card-border); display: flex; flex-direction: column; transition: background-color 0.3s, border-color 0.3s; }
+.card.full-span { grid-column: span 2; }
+.card.hidden-widget { display: none !important; }
+h2 { margin-top: 0; padding-bottom: 10px; font-size: 1.3em; display: flex; align-items: center; gap: 8px; }
+.spell-title { color: #e63946; border-bottom: 3px dashed #ffb703; }
+.states-title { color: #0077b6; border-bottom: 3px dashed #48cae4; }
+.timer-title { color: #2a9d8f; border-bottom: 3px dashed #8ecae6; }
+.story-title { color: #7209b7; border-bottom: 3px dashed #b5179e; }
+.match-title { color: #f77f00; border-bottom: 3px dashed #fcbf49; }
+.flash-title { color: #b5179e; border-bottom: 3px dashed #ffccd5; }
+.input-row { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+input[type="text"], input[type="number"], select, textarea { flex: 1; padding: 10px 14px; border: 2px solid var(--card-border); border-radius: 14px; font-size: 1em; font-family: inherit; background: var(--card-bg); color: var(--text-main); }
+textarea { width: 100%; min-height: 110px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #0077b6; }
+button.action-btn { background: var(--accent-btn); color: #1d3557; border: none; padding: 10px 16px; border-radius: 14px; font-size: 1em; font-weight: bold; cursor: pointer; transition: background 0.2s, transform 0.1s, opacity 0.2s; }
+button.action-btn:hover:not(:disabled) { background: var(--accent-btn-hover); color: white; transform: scale(1.02); }
+.math-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
+.topic-badge { background: #e0aaff; color: #3c096c; padding: 4px 12px; border-radius: 12px; font-size: 0.85em; font-weight: bold; }
+.score-badge { background: #d8f3dc; color: #1b4332; padding: 4px 12px; border-radius: 12px; font-size: 0.9em; font-weight: bold; }
+.box-panel { background: rgba(0, 119, 182, 0.07); padding: 18px; border-radius: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; text-align: center; }
+.big-prompt { font-size: 1.3em; font-weight: bold; line-height: 1.4; }
+.feedback-line { font-weight: bold; min-height: 22px; font-size: 1em; }
+.timer-display { font-size: 3em; font-weight: bold; letter-spacing: 2px; color: #1d3557; margin: 6px 0; }
+.noise-meter { display: flex; gap: 10px; justify-content: center; margin-top: 8px; flex-wrap: wrap; }
+.noise-pill { padding: 8px 14px; border-radius: 14px; border: 2px solid var(--card-border); font-weight: bold; cursor: pointer; opacity: 0.55; transition: all 0.2s; }
+.noise-pill.active { opacity: 1; transform: scale(1.06); border-color: #1d3557; box-shadow: 0 3px 8px rgba(0,0,0,0.12); }
+.flashcard { background: white; border: 3px dashed #b5179e; border-radius: 16px; padding: 26px 16px; font-size: 1.35em; font-weight: bold; cursor: pointer; min-height: 130px; display: flex; align-items: center; justify-content: center; transition: transform 0.2s; user-select: none; }
+.flashcard:hover { transform: scale(1.02); background: #fff0f6; }
+.match-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.match-tile { background: var(--badge-bg); border: 2px solid var(--card-border); border-radius: 14px; padding: 14px 8px; font-weight: bold; cursor: pointer; font-size: 1em; min-height: 64px; display: flex; align-items: center; justify-content: center; transition: all 0.15s; }
+.match-tile.selected { background: #fff3b0; border-color: #ffb703; transform: scale(1.04); }
+.match-tile.matched { background: #d8f3dc; border-color: #2a9d8f; color: #1b4332; cursor: default; opacity: 0.85; }
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: none; justify-content: center; align-items: center; z-index: 1000; padding: 16px; }
+.modal-box { background: var(--card-bg); color: var(--text-main); padding: 24px; border-radius: 20px; max-width: 480px; width: 100%; border: 3px solid var(--card-border); box-shadow: 0 10px 25px rgba(0,0,0,0.25); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 2px dashed var(--card-border); padding-bottom: 10px; }
+.setting-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; }
+.widget-toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+@media (max-width: 760px) {
+  .dashboard { grid-template-columns: 1fr; }
+  .header-card, .card.full-span { grid-column: span 1; }
+  .match-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="dashboard">
+  <div class="header-card">
+    <div>
+      <h1>🚀 4th Grade Centers & Games (Page 2)</h1>
+      <p id="greeting">Interactive Learning Stations, Spelling Bee, States & Creative Writing!</p>
+    </div>
+    <div class="header-right">
+      <a href="idk.html" class="nav-link">⬅️ Back to Page 1</a>
+      <div class="clock-box">
+        <div id="clock">12:00:00</div>
+        <div id="date">Loading date...</div>
+      </div>
+      <button class="settings-trigger" onclick="openSettings()">⚙️ Settings</button>
+    </div>
+  </div>
+
+  <!-- 4th Grade Spelling Bee & Word Unscramble -->
+  <div class="card" id="widget-spelling">
+    <h2 class="spell-title">🐝 4th Grade Spelling Bee</h2>
+    <div class="math-header-row">
+      <span class="topic-badge" style="background:#ffe5ec; color:#c9184a;">Unscramble the 4th Grade Word</span>
+      <span class="score-badge" id="spellScore">Spelled: 0 🐝</span>
+    </div>
+    <div class="box-panel" style="background: rgba(230, 57, 70, 0.07);">
+      <div style="font-size:0.98em; font-weight:bold; color:#e63946;" id="spellClue">Clue loading...</div>
+      <div class="big-prompt" id="scrambledWord" style="letter-spacing: 4px; font-size: 1.6em;">WORD</div>
+      <div class="input-row" style="margin-bottom:0; justify-content:center;">
+        <input type="text" id="spellInput" placeholder="Spell the word..." style="max-width:200px;" onkeypress="if(event.key==='Enter') checkSpelling()">
+        <button class="action-btn" onclick="checkSpelling()">Check</button>
+        <button class="action-btn" onclick="nextSpelling()">Next ➡️</button>
+      </div>
+      <div class="feedback-line" id="spellFeedback"></div>
+    </div>
+  </div>
+
+  <!-- US States & Capitals Challenge -->
+  <div class="card" id="widget-states">
+    <h2 class="states-title">🗽 U.S. States & Capitals</h2>
+    <div class="math-header-row">
+      <span class="topic-badge" style="background:#caf0f8; color:#03045e;">50 States Mastery</span>
+      <span class="score-badge" id="stateScore">Mastered: 0 🇺🇸</span>
+    </div>
+    <div class="box-panel">
+      <div class="big-prompt" id="statePrompt">What is the capital of Maryland?</div>
+      <div class="input-row" style="margin-bottom:0; justify-content:center;">
+        <input type="text" id="stateInput" placeholder="Type capital city..." style="max-width:200px;" onkeypress="if(event.key==='Enter') checkState()">
+        <button class="action-btn" onclick="checkState()">Check</button>
+        <button class="action-btn" onclick="nextState()">Skip ➡️</button>
+      </div>
+      <div class="feedback-line" id="stateFeedback"></div>
+    </div>
+  </div>
+
+  <!-- Classroom Station Timer & Voice Level Meter -->
+  <div class="card" id="widget-timer">
+    <h2 class="timer-title">⏱️ Center Timer & Voice Level</h2>
+    <div class="box-panel" style="background: rgba(42, 157, 143, 0.08);">
+      <div>
+        <div class="timer-display" id="timerDisplay">10:00</div>
+        <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+          <button class="action-btn" onclick="setTimer(5)">5 Min</button>
+          <button class="action-btn" onclick="setTimer(10)">10 Min</button>
+          <button class="action-btn" onclick="setTimer(15)">15 Min</button>
+          <button class="action-btn" onclick="toggleTimer()" id="startTimerBtn">▶️ Start</button>
+          <button class="action-btn" onclick="resetTimer()">🔄 Reset</button>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:bold; margin-bottom:4px;">Classroom Voice Level:</div>
+        <div class="noise-meter">
+          <div class="noise-pill active" style="background:#ffe5ec;" onclick="setVoice(this)">0: Silent</div>
+          <div class="noise-pill" style="background:#fff3b0;" onclick="setVoice(this)">1: Whisper</div>
+          <div class="noise-pill" style="background:#d8f3dc;" onclick="setVoice(this)">2: Partner</div>
+          <div class="noise-pill" style="background:#caf0f8;" onclick="setVoice(this)">3: Table Talk</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multiplication & Fraction Flashcards -->
+  <div class="card" id="widget-flash">
+    <h2 class="flash-title">⚡ Quick-Flip Study Flashcards</h2>
+    <div class="math-header-row">
+      <select id="flashDeck" onchange="loadFlashcard()" style="max-width:210px;">
+        <option value="mult">Times Tables (6s - 12s)</option>
+        <option value="frac">Equivalent Fractions</option>
+        <option value="vocab">4th Grade Science Terms</option>
+      </select>
+      <span class="topic-badge" style="background:#ffccd5; color:#590d22;">Click card to flip!</span>
+    </div>
+    <div class="box-panel" style="background: rgba(181, 23, 158, 0.07);">
+      <div class="flashcard" id="flashcardBox" onclick="flipCard()">7 × 8 = ?</div>
+      <div style="display:flex; justify-content:center; gap:10px;">
+        <button class="action-btn" onclick="flipCard()">🔄 Flip Card</button>
+        <button class="action-btn" onclick="nextFlashcard()">Next Card ➡️</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4th Grade Story Starter & Writing Pad -->
+  <div class="card" id="widget-story">
+    <h2 class="story-title">📝 Creative Writing Studio</h2>
+    <div class="math-header-row">
+      <span class="topic-badge">4th Grade Story Prompt</span>
+      <span class="score-badge" id="wordCountBadge">Words: 0</span>
+    </div>
+    <div class="box-panel" style="background: rgba(114, 9, 183, 0.07); text-align:left;">
+      <div style="font-weight:bold; color:#3c096c;" id="storyPrompt">Prompt loading...</div>
+      <textarea id="storyArea" placeholder="Write your story paragraph here! Remember capitals, punctuation, and vivid adjectives..." oninput="updateWordCount()"></textarea>
+      <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+        <button class="action-btn" onclick="newStoryPrompt()">🎲 New Story Idea</button>
+        <button class="action-btn" onclick="checkWriting()">✨ Check Writing</button>
+      </div>
+      <div class="feedback-line" id="writingFeedback"></div>
+    </div>
+  </div>
+
+  <!-- Fractions & Decimals Memory Match Game -->
+  <div class="card" id="widget-match">
+    <h2 class="match-title">🎯 Fraction & Decimal Match</h2>
+    <div class="math-header-row">
+      <span class="topic-badge" style="background:#fff3b0; color:#7f4f24;">Match equal values!</span>
+      <span class="score-badge" id="matchPairsBadge">Pairs: 0 / 6</span>
+    </div>
+    <div class="box-panel" style="background: rgba(247, 127, 0, 0.08);">
+      <div class="match-grid" id="matchGrid"></div>
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <div class="feedback-line" id="matchFeedback">Click two tiles that have the same value!</div>
+        <button class="action-btn" onclick="initMatchGame()">🔄 New Board</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div class="modal-overlay" id="settingsModal" onclick="if(event.target===this) closeSettings()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 style="margin:0;">⚙️ Page 2 Center Settings</h3>
+      <button class="action-btn" onclick="closeSettings()">✖</button>
+    </div>
+    <div class="setting-row">
+      <label for="themeSelect"><strong>Color Theme:</strong></label>
+      <select id="themeSelect" onchange="applyTheme(this.value)" style="max-width:200px;">
+        <option value="ocean">Ocean Blue (Default)</option>
+        <option value="forest">Forest Green</option>
+        <option value="sunset">Warm Sunset</option>
+        <option value="lavender">Lavender Galaxy</option>
+      </select>
+    </div>
+    <div class="setting-row">
+      <label for="fontScale"><strong>Text Size:</strong></label>
+      <select id="fontScale" onchange="document.documentElement.style.setProperty('--font-scale', this.value)" style="max-width:200px;">
+        <option value="0.95">Small</option>
+        <option value="1" selected>Normal</option>
+        <option value="1.12">Large</option>
+      </select>
+    </div>
+    <div class="setting-row">
+      <label><input type="checkbox" onchange="document.body.classList.toggle('no-dots', this.checked)"> Hide background dots</label>
+      <label><input type="checkbox" onchange="document.body.classList.toggle('no-shadows', this.checked)"> Flat cards</label>
+    </div>
+    <div style="margin-top:12px;">
+      <strong>Show / Hide Page 2 Stations:</strong>
+      <div class="widget-toggles">
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-spelling', this.checked)"> Spelling Bee</label>
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-states', this.checked)"> States & Capitals</label>
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-timer', this.checked)"> Center Timer</label>
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-flash', this.checked)"> Flashcards</label>
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-story', this.checked)"> Writing Studio</label>
+        <label><input type="checkbox" checked onchange="toggleWidget('widget-match', this.checked)"> Fraction Match</label>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Clock
+function updateClock() {
+  const now = new Date();
+  document.getElementById('clock').textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  document.getElementById('date').textContent = now.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// Spelling Bee
+const spellBank = [
+  { word: "ECOSYSTEM", clue: "A community of living and nonliving things interacting in nature." },
+  { word: "FRACTION", clue: "A number that names part of a whole, like 3/4." },
+  { word: "PERIMETER", clue: "The total distance around the outside of a shape." },
+  { word: "CONTINENT", clue: "One of Earth's seven giant landmasses, like North America." },
+  { word: "ADJECTIVE", clue: "A word that describes a noun, such as 'sparkling' or 'brave'." },
+  { word: "HYPOTHESIS", clue: "A smart scientific prediction you can test in an experiment." },
+  { word: "DEMOCRACY", clue: "A government where citizens vote to choose their leaders." },
+  { word: "ELECTRICITY", clue: "A form of energy that powers lights, computers, and appliances." }
+];
+let spellIdx = 0, spellScore = 0;
+function scramble(w) {
+  let arr = w.split('');
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr.join('') === w ? scramble(w) : arr.join(' ');
+}
+function loadSpelling() {
+  const item = spellBank[spellIdx % spellBank.length];
+  document.getElementById('spellClue').textContent = "Clue: " + item.clue;
+  document.getElementById('scrambledWord').textContent = scramble(item.word);
+  document.getElementById('spellInput').value = '';
+  document.getElementById('spellFeedback').textContent = '';
+}
+function checkSpelling() {
+  const guess = document.getElementById('spellInput').value.trim().toUpperCase();
+  const target = spellBank[spellIdx % spellBank.length].word;
+  const fb = document.getElementById('spellFeedback');
+  if (!guess) return;
+  if (guess === target) {
+    spellScore++;
+    document.getElementById('spellScore').textContent = `Spelled: ${spellScore} 🐝`;
+    fb.style.color = '#1b4332';
+    fb.textContent = `🎉 Correct! ${target} is spelled right!`;
+  } else {
+    fb.style.color = '#c9184a';
+    fb.textContent = '❌ Check the scrambled letters and try again!';
+  }
+}
+function nextSpelling() { spellIdx++; loadSpelling(); }
+
+// US States & Capitals
+const statesBank = [
+  { state: "Maryland", cap: "Annapolis" },
+  { state: "California", cap: "Sacramento" },
+  { state: "Texas", cap: "Austin" },
+  { state: "New York", cap: "Albany" },
+  { state: "Florida", cap: "Tallahassee" },
+  { state: "Virginia", cap: "Richmond" },
+  { state: "Pennsylvania", cap: "Harrisburg" },
+  { state: "Illinois", cap: "Springfield" },
+  { state: "Colorado", cap: "Denver" },
+  { state: "Washington", cap: "Olympia" }
+];
+let stateIdx = 0, stateScore = 0;
+function loadState() {
+  const item = statesBank[stateIdx % statesBank.length];
+  document.getElementById('statePrompt').textContent = `What is the capital of ${item.state}?`;
+  document.getElementById('stateInput').value = '';
+  document.getElementById('stateFeedback').textContent = '';
+}
+function checkState() {
+  const guess = document.getElementById('stateInput').value.trim().toLowerCase();
+  const item = statesBank[stateIdx % statesBank.length];
+  const fb = document.getElementById('stateFeedback');
+  if (!guess) return;
+  if (guess === item.cap.toLowerCase()) {
+    stateScore++;
+    document.getElementById('stateScore').textContent = `Mastered: ${stateScore} 🇺🇸`;
+    fb.style.color = '#1b4332';
+    fb.textContent = `🎉 Yes! ${item.cap} is the capital of ${item.state}!`;
+  } else {
+    fb.style.color = '#c9184a';
+    fb.textContent = `❌ Not quite! Starts with "${item.cap[0]}..."`;
+  }
+}
+function nextState() { stateIdx++; loadState(); }
+
+// Center Timer & Voice Level
+let timerSeconds = 600, defaultSeconds = 600, timerInterval = null;
+function renderTimer() {
+  const m = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+  const s = String(timerSeconds % 60).padStart(2, '0');
+  document.getElementById('timerDisplay').textContent = `${m}:${s}`;
+}
+function setTimer(mins) {
+  clearInterval(timerInterval);
+  timerInterval = null;
+  document.getElementById('startTimerBtn').textContent = '▶️ Start';
+  defaultSeconds = mins * 60;
+  timerSeconds = defaultSeconds;
+  renderTimer();
+}
+function toggleTimer() {
+  const btn = document.getElementById('startTimerBtn');
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+    btn.textContent = '▶️ Start';
+  } else {
+    btn.textContent = '⏸️ Pause';
+    timerInterval = setInterval(() => {
+      if (timerSeconds > 0) {
+        timerSeconds--;
+        renderTimer();
+      } else {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        btn.textContent = '▶️ Start';
+        document.getElementById('timerDisplay').textContent = "⏰ Time's Up!";
+      }
+    }, 1000);
+  }
+}
+function resetTimer() { setTimer(defaultSeconds / 60); }
+function setVoice(el) {
+  document.querySelectorAll('.noise-pill').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// Flashcards
+const decks = {
+  mult: [
+    { f: "7 × 8 = ?", b: "56" }, { f: "9 × 6 = ?", b: "54" }, { f: "12 × 5 = ?", b: "60" },
+    { f: "8 × 8 = ?", b: "64" }, { f: "11 × 9 = ?", b: "99" }, { f: "7 × 9 = ?", b: "63" }
+  ],
+  frac: [
+    { f: "1/2 = ?/4", b: "2/4" }, { f: "3/4 = ?/8", b: "6/8" }, { f: "2/5 = ?/10", b: "4/10" },
+    { f: "0.5 as a fraction", b: "1/2 (or 5/10)" }, { f: "0.25 as a fraction", b: "1/4 (or 25/100)" }
+  ],
+  vocab: [
+    { f: "Evaporation", b: "When liquid water heats up and turns into water vapor (gas)." },
+    { f: "Conductor", b: "A material (like metal) that lets electricity or heat flow easily." },
+    { f: "Erosion", b: "The movement of weathered rock and soil by wind, water, or ice." },
+    { f: "Herbivore", b: "An animal that eats only plants." }
+  ]
+};
+let flashIdx = 0, flipped = false;
+function loadFlashcard() {
+  flipped = false;
+  const deck = decks[document.getElementById('flashDeck').value];
+  const card = deck[flashIdx % deck.length];
+  document.getElementById('flashcardBox').textContent = card.f;
+}
+function flipCard() {
+  const deck = decks[document.getElementById('flashDeck').value];
+  const card = deck[flashIdx % deck.length];
+  flipped = !flipped;
+  document.getElementById('flashcardBox').textContent = flipped ? card.b : card.f;
+}
+function nextFlashcard() { flashIdx++; loadFlashcard(); }
+
+// Creative Writing Studio
+const prompts = [
+  "Imagine you discover a secret door behind the classroom bookshelf. Where does it lead?",
+  "Write a story from the point of view of a pencil during a 4th-grade math test!",
+  "If you could invent a brand-new animal, what habitats would it live in and what would it eat?",
+  "You wake up with the ability to talk to animals for one day. What do the playground squirrels say?"
+];
+let promptIdx = 0;
+function newStoryPrompt() {
+  document.getElementById('storyPrompt').textContent = "Prompt: " + prompts[promptIdx % prompts.length];
+  promptIdx++;
+}
+function updateWordCount() {
+  const text = document.getElementById('storyArea').value.trim();
+  const words = text ? text.split(/\s+/).length : 0;
+  document.getElementById('wordCountBadge').textContent = `Words: ${words}`;
+}
+function checkWriting() {
+  const text = document.getElementById('storyArea').value.trim();
+  const fb = document.getElementById('writingFeedback');
+  if (!text) { fb.style.color = '#c9184a'; fb.textContent = "Write a sentence first!"; return; }
+  const startsCap = /^[A-Z]/.test(text);
+  const endsPunct = /[.!?]$/.test(text);
+  if (startsCap && endsPunct) {
+    fb.style.color = '#1b4332';
+    fb.textContent = "🌟 Great job starting with a capital letter and ending with punctuation!";
+  } else {
+    fb.style.color = '#e63946';
+    fb.textContent = "✏️ Tip: Make sure your first word starts with a CAPITAL letter and ends with . ! or ?";
+  }
+}
+
+// Fraction & Decimal Match Game
+const matchPairs = [
+  { id: 1, label: "1/2" }, { id: 1, label: "0.5" },
+  { id: 2, label: "1/4" }, { id: 2, label: "0.25" },
+  { id: 3, label: "3/4" }, { id: 3, label: "0.75" },
+  { id: 4, label: "1/10" }, { id: 4, label: "0.1" },
+  { id: 5, label: "2/4" }, { id: 5, label: "5/10" },
+  { id: 6, label: "1 whole" }, { id: 6, label: "4/4" }
+];
+let selectedTiles = [], matchedCount = 0;
+function initMatchGame() {
+  selectedTiles = [];
+  matchedCount = 0;
+  document.getElementById('matchPairsBadge').textContent = "Pairs: 0 / 6";
+  document.getElementById('matchFeedback').textContent = "Click two tiles that have the same value!";
+  const shuffled = [...matchPairs].sort(() => Math.random() - 0.5);
+  const grid = document.getElementById('matchGrid');
+  grid.innerHTML = '';
+  shuffled.forEach(item => {
+    const tile = document.createElement('div');
+    tile.className = 'match-tile';
+    tile.textContent = item.label;
+    tile.dataset.pairId = item.id;
+    tile.onclick = () => selectTile(tile);
+    grid.appendChild(tile);
+  });
+}
+function selectTile(tile) {
+  if (tile.classList.contains('matched') || tile.classList.contains('selected') || selectedTiles.length >= 2) return;
+  tile.classList.add('selected');
+  selectedTiles.push(tile);
+  if (selectedTiles.length === 2) {
+    const [t1, t2] = selectedTiles;
+    const fb = document.getElementById('matchFeedback');
+    if (t1.dataset.pairId === t2.dataset.pairId) {
+      t1.classList.remove('selected'); t2.classList.remove('selected');
+      t1.classList.add('matched'); t2.classList.add('matched');
+      matchedCount++;
+      document.getElementById('matchPairsBadge').textContent = `Pairs: ${matchedCount} / 6`;
+      fb.style.color = '#1b4332';
+      fb.textContent = matchedCount === 6 ? "🏆 You matched every single pair!" : "✅ Nice match!";
+      selectedTiles = [];
+    } else {
+      fb.style.color = '#c9184a';
+      fb.textContent = "❌ Not equal—try again!";
+      setTimeout(() => {
+        t1.classList.remove('selected');
+        t2.classList.remove('selected');
+        selectedTiles = [];
+      }, 650);
+    }
+  }
+}
+
+// Settings
+function openSettings() { document.getElementById('settingsModal').style.display = 'flex'; }
+function closeSettings() { document.getElementById('settingsModal').style.display = 'none'; }
+function toggleWidget(id, show) { document.getElementById(id).classList.toggle('hidden-widget', !show); }
+function applyTheme(t) {
+  const r = document.documentElement.style;
+  if (t === 'forest') {
+    r.setProperty('--bg-color', '#e8f5e9'); r.setProperty('--dot-color', '#c8e6c9');
+    r.setProperty('--header-grad', 'linear-gradient(135deg, #2d6a4f, #52b788)'); r.setProperty('--card-border', '#95d5b2');
+  } else if (t === 'sunset') {
+    r.setProperty('--bg-color', '#fff3e0'); r.setProperty('--dot-color', '#ffe0b2');
+    r.setProperty('--header-grad', 'linear-gradient(135deg, #e85d04, #f48c06)'); r.setProperty('--card-border', '#ffba08');
+  } else if (t === 'lavender') {
+    r.setProperty('--bg-color', '#f3e5f5'); r.setProperty('--dot-color', '#e1bee7');
+    r.setProperty('--header-grad', 'linear-gradient(135deg, #5a189a, #9d4edd)'); r.setProperty('--card-border', '#c77dff');
+  } else {
+    r.setProperty('--bg-color', '#e0f7fa'); r.setProperty('--dot-color', '#b2ebf2');
+    r.setProperty('--header-grad', 'linear-gradient(135deg, #0077b6, #00b4d8)'); r.setProperty('--card-border', '#ade8f4');
+  }
+}
+
+// Initialize
+loadSpelling();
+loadState();
+loadFlashcard();
+newStoryPrompt();
+initMatchGame();
+</script>
+</body>
+</html>
